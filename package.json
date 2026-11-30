@@ -1,0 +1,46 @@
+{
+  "name": "echoflow-desktop",
+  "version": "1.0.0",
+  "description": "Voice-first dictation with Reddit Kannada and Indian vernacular code-switching for Windows and Desktop",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.echoflow.desktop",
+    "productName": "EchoFlow",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "keywords": [
+    "dictation",
+    "speech-to-text",
+    "voice",
+    "ai",
+    "gemini",
+    "kannada",
+    "kanglish",
+    "windows"
+  ],
+  "author": "EchoFlow Team",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^40.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
